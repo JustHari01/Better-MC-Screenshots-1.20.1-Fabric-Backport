@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.gdlev.better_screenshots.mixin.client",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "GuiMixin",
+    "KeyboardHandlerMixin",
+    "MouseHandlerMixin",
+    "OptionsScreenMixin",
+    "ScreenshotRecorderMixin",
+    "TitleScreenMixin",
+    "ScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

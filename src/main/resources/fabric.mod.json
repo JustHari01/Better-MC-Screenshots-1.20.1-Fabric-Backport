@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "better_screenshots",
+  "version": "${version}",
+  "name": "Better MC Screenshots (UNOFFICIAL)",
+  "description": "Enhance your screenshots with previews, sounds, and an in-game gallery!",
+  "authors": [
+    "GDLev"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/better-mc-screenshots",
+    "sources": "https://github.com/JustHari01/Better-MC-Screenshots-1.20.1-Fabric-Backport",
+    "issues": "https://github.com/JustHari01/Better-MC-Screenshots-1.20.1-Fabric-Backport/issues"
+  },
+  "license": "GPL-3.0-only",
+  "icon": "assets/better_screenshots/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "dev.gdlev.better_screenshots.client.Better_screenshotsDataGenerator"
+    ],
+    "client": [
+      "dev.gdlev.better_screenshots.client.Better_screenshotsClient"
+    ],
+    "modmenu": [
+      "dev.gdlev.better_screenshots.client.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "better_screenshots.mixins.json",
+    {
+      "config": "better_screenshots.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "fabric-command-api-v2": "*",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  }
+}
